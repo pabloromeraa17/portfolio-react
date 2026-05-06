@@ -1,0 +1,431 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', system-ui, sans-serif;
+  }
+  
+  body {
+    background:
+    radial-gradient(
+      circle at top,
+      rgba(56, 189, 248, 0.12),
+      transparent 60%
+    ),
+    linear-gradient(
+      180deg,
+      #020617 0%,
+      #020617 100%
+    );
+  color: #e5e7eb;
+  }
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+    padding-top: 6rem;
+  }
+  .hero h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    letter-spacing: -1px;
+  }
+  
+  .hero p {
+    font-size: 1.2rem;
+    opacity: 0.85;
+  }
+  .navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 1.5rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(10px);
+    z-index: 100;
+  }
+  
+  .logo {
+    font-weight: 700;
+    font-size: 1.2rem;
+  }
+  
+  .navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+  }
+  
+  .navbar a {
+    text-decoration: none;
+    color: #e5e7eb;
+    font-weight: 500;
+    position: relative;
+  }
+  
+  .navbar a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background: #38bdf8;
+    transition: width 0.3s ease;
+  }
+  
+  .navbar a:hover::after {
+    width: 100%;
+  }
+  .about {
+    min-height: 80vh;
+    padding: 6rem 3rem;
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .about h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+  }
+  
+  .about p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    opacity: 0.9;
+  }
+  .projects {
+    padding: 6rem 3rem;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  
+  .projects h2 {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+  }
+  
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+  }
+  
+  .project-card {
+    background: rgba(30, 41, 59, 0.6);
+    padding: 2rem;
+    border-radius: 16px;
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .project-card h3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+  }
+  
+  .project-card p {
+    font-size: 0.95rem;
+    opacity: 0.85;
+  }
+  
+  .tech {
+    font-size: 0.85rem;
+    color: #38bdf8;
+  }
+  .coming-soon {
+    margin-top: 3rem;
+    padding: 4rem 2rem;
+    text-align: center;
+    background: rgba(30, 41, 59, 0.6);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+  }
+  
+  .coming-soon h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+  
+  .coming-soon p {
+    font-size: 1rem;
+    opacity: 0.85;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  section {
+    scroll-margin-top: 100px;
+  }
+  .contact {
+    padding: 6rem 3rem;
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .contact h2 {
+    font-size: 2.5rem;
+  }
+  
+  .contact p {
+    max-width: 600px;
+    opacity: 0.85;
+  }
+  
+  .contact-info {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+  
+  .contact-info a {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+  
+    text-decoration: none;
+    color: #e5e7eb;
+    font-size: 1.1rem;
+    padding: 1rem 1.5rem;
+    background: rgba(30, 41, 59, 0.6);
+    border-radius: 14px;
+    backdrop-filter: blur(10px);
+    transition: transform 0.2s ease, background 0.2s ease;
+  }
+  
+  .contact-info a:hover {
+    transform: translateY(-3px);
+    background: rgba(56, 189, 248, 0.15);
+  }
+  @media (max-width: 768px) {
+    .hero {
+      padding: 6rem 1.5rem 4rem;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 2.2rem;
+    }
+    .hero p {
+      font-size: 1.1rem;
+    }
+    .nav-links {
+        display: none;
+    }
+    section {
+        padding: 4rem 1.5rem;
+    }
+    section h2 {
+        font-size: 1.8rem;
+    }
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+    .contact-info {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .contact-info a {
+        width: 100%;
+        justify-content: center;
+    }
+    .burger {
+        display: flex;
+    }
+    
+    .nav-links {
+        display: none;
+    }
+    .footer {
+        padding: 2rem 1rem;
+      }
+    .logo span {
+        display: none;
+    }
+    .btn-primary {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .skills-grid {
+        gap: 1rem;
+      }
+  }
+  /* HAMBURGUESA */
+.burger {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+    z-index: 200;
+  }
+  
+  .burger span {
+    width: 25px;
+    height: 3px;
+    background: white;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+  }
+  
+  /* Animación X */
+  .burger.open span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+  .burger.open span:nth-child(2) {
+    opacity: 0;
+  }
+  .burger.open span:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+  }
+  
+  /* MENÚ MÓVIL */
+  .mobile-menu {
+    position: absolute;
+    top: 80px;
+    right: 1.5rem;
+    background: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 1.5rem;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .mobile-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+  }
+  .footer {
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(10px);
+    color: #9ca3af;
+  }
+  
+  .footer p {
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+  }
+  
+  .footer-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1.2rem;
+  }
+  
+  .footer-icons a {
+    color: #e5e7eb;
+    transition: transform 0.2s ease, color 0.2s ease;
+  }
+  
+  .footer-icons a:hover {
+    transform: translateY(-3px);
+    color: #38bdf8;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 600;
+    font-size: 1.2rem;
+  }
+  
+  .logo img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #38bdf8;
+  }
+
+  .btn-primary {
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 0.9rem 2rem;
+    background: #38bdf8;
+    color: #0f172a;
+    font-weight: 600;
+    border-radius: 999px;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(56, 189, 248, 0.4);
+  }
+  .skills {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  
+  .skills-grid {
+    margin-top: 3rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .skill-card {
+    background: rgba(15, 23, 42, 0.7);
+    backdrop-filter: blur(10px);
+    border-radius: 18px;
+    padding: 1.5rem;
+    transition: transform 0.2s ease;
+  }
+  
+  .skill-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .skill-card h3 {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    color: #38bdf8;
+  }
+  
+  .skill-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .skill-card li {
+    font-size: 0.95rem;
+    color: #e5e7eb;
+    padding: 0.3rem 0;
+  }
+  .lang-btn {
+    background: transparent;
+    border: 1px solid #38bdf8;
+    color: #38bdf8;
+    padding: 0.4rem 0.8rem;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 0.85rem;
+  }
+  
+  .lang-btn:hover {
+    background: #38bdf8;
+    color: #020617;
+  }
